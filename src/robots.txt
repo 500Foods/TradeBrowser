@@ -1,0 +1,5 @@
+# 2026-11-30 Garnet (GN-10): allow crawlers and point at this host's sitemap.
+User-agent: *
+Allow: /
+
+Sitemap: https://trade-browser.500foods.com/sitemap.xml

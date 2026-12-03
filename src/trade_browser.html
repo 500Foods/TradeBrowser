@@ -3,8 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Trade Browser - Interactive D3 visualization for trade data">
+  <meta name="description" content="Interactive browser for USDA ERS Vegetable Trade data. Volumes and values between the US and other countries.">
   <title>Trade Browser</title>
+  <!-- 2026-11-30 Garnet (GN-10): canonical and Open Graph tags. -->
+  <link rel="canonical" href="https://trade-browser.500foods.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Trade Browser">
+  <meta property="og:description" content="Interactive browser for USDA ERS Vegetable Trade data. Volumes and values between the US and other countries.">
+  <meta property="og:url" content="https://trade-browser.500foods.com/">
+  <meta property="og:image" content="https://www.500foods.com/sites/default/files/2026-11/trade-browser-og.png">
+  <meta property="og:image:alt" content="Trade Browser, USDA ERS vegetable trade data">
 
   <!-- CSS Dependencies -->
   <link rel="stylesheet" href="trade_browser_base.css">
@@ -53,6 +61,8 @@
         <i class="fas fa-chart-line"></i>
         <span>Trade Browser</span>
       </h3>
+      <!-- 2026-11-30 Garnet (GN-10): visible link back to the www project page. -->
+      <p class="www-credit" style="margin:6px 12px 0;font-size:0.8rem;"><a href="https://www.500foods.com/project/trade-browser" style="color:inherit;text-decoration:underline;">About Trade Browser on 500 Foods</a></p>
       <button class="close-btn" id="close-panel" aria-label="Close panel" onclick="console.log('X button clicked'); HMB.toggleControlPanel();">
         <i class="fas fa-times"></i>
       </button>
